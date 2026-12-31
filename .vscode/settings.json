@@ -1,0 +1,7 @@
+{
+    "rust-analyzer.runnables.extraEnv": null,
+    "rust-analyzer.server.extraEnv": {
+    "RUSTUP_TOOLCHAIN": "stable"
+  }
+}
+
